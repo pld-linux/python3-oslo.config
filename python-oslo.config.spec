@@ -10,7 +10,7 @@ Summary(pl.UTF-8):	API do konfiguracji Oslo
 Name:		python-oslo.config
 # keep 7.x here for python2 support
 Version:	7.0.0
-Release:	2
+Release:	3
 License:	Apache v2.0
 Group:		Libraries/Python
 Source0:	https://files.pythonhosted.org/packages/source/o/oslo.config/oslo.config-%{version}.tar.gz
